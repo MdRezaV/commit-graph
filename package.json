@@ -1,0 +1,15 @@
+{
+  "name": "commit-graph",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generate a GitHub contribution history whose volume gradually increases over a configured date range, with realistic day-to-day texture.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "plan": "node index.js --plan",
+    "generate": "node index.js",
+    "verify": "node verify.js"
+  },
+  "keywords": ["git", "github", "contribution-graph", "commit-generator"],
+  "license": "MIT"
+}

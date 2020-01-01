@@ -1,0 +1,79 @@
+{
+  "startDate": "2020-01-01",
+  "endDate": "2026-05-31",
+  "timezoneOffset": "+03:30",
+  "yearIntensity": {
+    "2020": 0.02,
+    "2021": 0.032,
+    "2022": 0.055,
+    "2023": 0.09,
+    "2024": 0.16,
+    "2025": 0.62,
+    "2026": 0.88
+  },
+  "yearActivity": {
+    "2020": 0.06,
+    "2021": 0.07,
+    "2022": 0.085,
+    "2023": 0.1,
+    "2024": 0.12,
+    "2025": 0.11,
+    "2026": 0.15
+  },
+  "noise": {
+    "runPersistence": 0.72,
+    "episodeLevelSpread": 0.55,
+    "burstSpread": 0.7,
+    "marathonChance": 0.06,
+    "marathonMultiplier": 5,
+    "dispersion": 1.2,
+    "weekendFactor": 0.4,
+    "summerMonths": [
+      6,
+      7,
+      8
+    ],
+    "summerFactor": 1.5,
+    "bigBreakChance": 0.8,
+    "bigBreakMedianDays": 45,
+    "bigBreakSpread": 1.1,
+    "bigBreakMaxDays": 140,
+    "yearVariation": 0.08,
+    "maxCommitsPerDayCap": 45,
+    "bigBreakMaxFraction": 0.35,
+    "monthFeedbackGain": 2
+  },
+  "workdayStartHour": 6,
+  "workdayEndHour": 23,
+  "diurnal": [
+    0.05,
+    0.02,
+    0.02,
+    0.03,
+    0.08,
+    0.2,
+    0.45,
+    0.75,
+    1.05,
+    1.3,
+    1.35,
+    1.25,
+    1.05,
+    1.15,
+    1.2,
+    1.25,
+    1.15,
+    1.05,
+    1.15,
+    1.3,
+    1.25,
+    0.95,
+    0.55,
+    0.2
+  ],
+  "author": {
+    "name": "MdRezaV",
+    "email": "37976092+MdRezaV@users.noreply.github.com"
+  },
+  "seed": 20240501
+}
